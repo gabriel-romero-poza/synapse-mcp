@@ -1,0 +1,33 @@
+---
+description: How AI agents should work in this repo — read first, then act
+alwaysApply: true
+---
+
+# Agentic workflow
+
+Before making changes in this repo, follow this workflow.
+
+## 1. Read context
+
+- **AGENTS.md** — project purpose, stack, and current phase.
+- **docs/** — vision, architecture, and any design notes.
+- **.cursor/rules/** — commit format, TypeScript rules, and other guardrails.
+- **CONTRIBUTING.md** — commit conventions, PR process, and code standards.
+
+This reduces hallucinations and keeps edits aligned with the project.
+
+## 2. Scope and commits
+
+- One logical change per commit. Use **Conventional Commits** (see commits rule).
+- Prefer small, reviewable edits over one large “do everything” change.
+- If the user’s request is vague, break it into clear steps and confirm if needed.
+
+## 3. When in doubt, ask
+
+- Ambiguous requirements, conflicting instructions, or changes that would remove or bypass guardrails (e.g. CONTRIBUTING, AGENTS.md, rules): **ask the user** instead of guessing.
+- Do not remove or weaken AGENTS.md, CONTRIBUTING.md, or .cursor/rules unless the user explicitly requests it.
+
+## 4. After editing
+
+- Ensure the project still builds (`pnpm run build`).
+- Propose commit message(s) that follow the commit rule.

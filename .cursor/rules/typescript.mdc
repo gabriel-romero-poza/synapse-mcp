@@ -1,0 +1,32 @@
+---
+description: TypeScript and Node.js standards for Synapse
+globs: "**/*.ts"
+alwaysApply: false
+---
+
+# TypeScript standards
+
+- **Strict:** Respect `tsconfig.json` (strict mode). No `any` without a brief comment.
+- **Module:** ESM only (`"type": "module"`). Use `import`/`export`.
+- **Async:** Prefer `async/await`; handle errors (no empty `catch`).
+- **Paths:** Use `path.join()` or `path.resolve()` for file paths so behavior is correct on Windows and Unix.
+- **Agnostic:** No product-specific logic (no hardcoded app names, domains, or business rules in core).
+
+**Error handling:**
+
+```typescript
+// ❌ BAD
+try {
+  await doSomething();
+} catch (e) {}
+
+// ✅ GOOD
+try {
+  await doSomething();
+} catch (err) {
+  console.error('[synapse] failed to load docs:', err);
+  throw err; // or return a safe default
+}
+```
+
+**Dependencies:** Use pnpm. Do not add npm-specific files (e.g. package-lock.json).

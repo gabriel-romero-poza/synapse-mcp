@@ -1,0 +1,25 @@
+---
+description: Commit message format (Conventional Commits) — use for every commit
+alwaysApply: true
+---
+
+# Commit messages
+
+Use **Conventional Commits** for every commit.
+
+Format: `type(scope): short description`
+
+**Types:** `feat` | `fix` | `docs` | `chore` | `refactor` | `test` | `ci`
+
+**Rules:**
+- One logical change per commit.
+- Subject: imperative, lowercase after colon, no period, ~50 chars.
+- Do not commit with messages like "WIP", "fix", "updates", or "changes".
+
+**Examples:**
+- `feat(mcp): expose docs as MCP resources`
+- `fix(server): handle missing docs directory`
+- `docs: add AGENTS.md and project context`
+- `chore(deps): bump zod to ^3.23`
+
+See CONTRIBUTING.md for full details.
