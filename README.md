@@ -88,9 +88,14 @@ synapse
 ## Project layout
 
 ```
-synapse/
+synapse-mcp/
+├── .cursor/rules/    # Cursor rules (commits, TypeScript, agentic workflow)
+├── .github/          # PR template, issue templates
+├── docs/             # Project vision and design (source of truth)
 ├── src/
 │   └── index.ts      # Entrypoint (MCP server stub)
+├── AGENTS.md         # Context for AI agents
+├── CONTRIBUTING.md   # Commit conventions, PR process, guardrails
 ├── package.json
 ├── tsconfig.json
 ├── pnpm-lock.yaml
@@ -102,7 +107,7 @@ synapse/
 
 ## Contributing
 
-Contributions are welcome. Please open an issue to discuss bigger changes, and use pull requests for patches and small features. Keep the scope **agnostic**: no product-specific logic inside Synapse; conventions and optional config only.
+Contributions are welcome. See **[CONTRIBUTING.md](CONTRIBUTING.md)** for commit conventions (Conventional Commits), PR process, and guardrails. Open an issue for bigger changes; use pull requests for patches and small features. Keep the scope **agnostic**: no product-specific logic inside Synapse; conventions and optional config only.
 
 ---
 
