@@ -34,8 +34,8 @@ Synapse exposes your project’s documentation as [Model Context Protocol](https
 
 ```bash
 # Clone the repo
-git clone https://github.com/<TU_USUARIO>/synapse.git
-cd synapse
+git clone https://github.com/gabriel-romero-poza/synapse-mcp.git
+cd synapse-mcp
 
 # Install dependencies
 pnpm install
@@ -49,7 +49,7 @@ Or use as a dependency in another project:
 ```bash
 pnpm add synapse-mcp   # when published to npm
 # or from git
-pnpm add github:<TU_USUARIO>/synapse
+pnpm add github:gabriel-romero-poza/synapse-mcp
 ```
 
 ---
